@@ -1,2 +1,37 @@
-# makefun-password-one-line
-Forgot Your Password Again: The One-Line Excuse — make.fun entry materials
+# Forgot Your Password Again: The One-Line Excuse
+
+> Entry materials for the make.fun bounty: https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355
+
+## The one line
+
+**I did not forget my password; my password forgot me first — right after I changed it at 2 a.m. to something "unforgettable" and threw away the sticky note with total confidence.**
+
+## 中文版
+
+**不是我忘了密码，是密码先忘了我——就在我凌晨两点把它改成一个“绝对忘不了”的新密码，并自信地扔掉那张便利贴之后。**
+
+## Why it works
+
+- **One sentence, one scene:** a 2 a.m. password reset, an "unforgettable" new password, and a sticky note thrown away with confidence.
+- **Relatable reversal:** everyone has been locked out; blaming the password for forgetting its owner flips the usual excuse.
+- **Built-in punchline:** the confidence of throwing away the note is what makes the lockout inevitable — and funny.
+
+## Backup one-liners
+
+1. I remembered the password perfectly — just not which of my seventeen "final" versions this website was still using.
+2. My password manager knows everything, which is exactly why it chose today, on a new phone, to ask me for the master password.
+3. It was not a forgotten password; it was a successful security test, and unfortunately I was the attacker.
+4. I typed it correctly three times, so the website helpfully changed the rules and called my memory a suspicious activity.
+
+## Ready-to-post copy
+
+Forgot your password again? Same. My official excuse:
+
+> I did not forget my password; my password forgot me first — right after I changed it at 2 a.m. to something "unforgettable" and threw away the sticky note with total confidence.
+
+#makefun #password #oneline #excuse
+
+## Files
+
+- `README.md` — main entry, Chinese version, rationale, backups, and posting copy (this file).
+- `entry.txt` — plain-text version of the one-line entry for copy-and-paste submission.
