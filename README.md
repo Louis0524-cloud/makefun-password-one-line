@@ -1,6 +1,10 @@
 # Forgot Your Password Again: The One-Line Excuse
 
-> Entry materials for the make.fun bounty: https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ff69b4.svg)](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Python 3](https://img.shields.io/badge/Python-3-blue.svg)](main.py)
+
+**🏆 赛页 / Bounty page:** [Forgot Your Password Again: The One-Line Excuse — make.fun](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355)
+
+> Entry materials for the make.fun bounty: [make.fun bounty page](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355)
 
 ## The one line
 
